@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Virtual environments
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and outputs (large/sensitive)
+data/
+plots/
+
+# Models and checkpoints (large binaries)
+models/*.h5
+models/*.pth
+models/*.pt
+models/*.pkl
+models/*.joblib
+models/*.ckpt
+
+# Logs
+*.log
+
+# Misc
+Thumbs.db
+

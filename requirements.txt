@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+joblib
+torch
+tensorflow
+
+# Optional (if using GPU-enabled Colab): install torch according to CUDA version
+# For CPU-only or default Colab, the above is usually fine; adjust versions as needed.
